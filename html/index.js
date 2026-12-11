@@ -705,8 +705,10 @@ function showDashboard(server, $indicator, isRunning, isInTransition){
 			':' + service.port : '';
 		    var suffix = service.suffix ?
 			service.suffix : "";
+		    var ipaddr = service.ipaddr ?
+			service.ipaddr : server.ipaddr;
 		    var url = 
-			scheme + "://" + server.ipaddr + port + 
+			scheme + "://" + ipaddr + port + 
 			"/" + suffix;
 		    var $icon = $('<div></div>').attr({
 			"class": "icon"
